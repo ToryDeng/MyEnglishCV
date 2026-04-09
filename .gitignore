@@ -30,6 +30,7 @@
 *.bcf
 *.bcf-SAVE-ERROR
 *.blg
+*.bpx
 *-blx.aux
 *-blx.bib
 *.run.xml
