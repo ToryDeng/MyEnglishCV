@@ -7,7 +7,16 @@
 \documentclass[11pt, a4paper]{awesome-cv}
 
 \geometry{left=1.2cm, top=.8cm, right=1.2cm, bottom=1.6cm, footskip=.5cm}
-\usepackage[backend=biber,style=numeric,sorting=ydnt,maxbibnames=99]{biblatex}
+
+\usepackage[
+  backend=biber,
+  style=publist,
+  plsorting=ydnt,
+  maxbibnames=99,
+  plauthorhandling=highlight
+]{biblatex}
+
+\plauthorname[Tao]{Deng}
 \addbibresource{publications.bib}
 \input{content/publication-style.tex}
 

@@ -1,6 +1,7 @@
 % biblatex-publist auxiliary file: count of items for reverse numbering and stats
-\csedef {bpl@itemnumber:dengCofunctionalGroupingbasedApproach2023}{1}\csedef {bpl@itemsec:dengCofunctionalGroupingbasedApproach2023}{0}
-\csedef {bpl@itemnumber:dengLEGEND}{2}\csedef {bpl@itemsec:dengLEGEND}{0}
-\csedef {bpl@itemnumber:liang2023energy}{3}\csedef {bpl@itemsec:liang2023energy}{0}
-\csedef {bpl@itemnumber:Deng2021short}{4}\csedef {bpl@itemsec:Deng2021short}{0}
-\csdef {bpl@items}{4}\csdef {bpl@secitems:0}{4}
+\csedef {bpl@itemnumber:deng2025LEGEND}{1}\csedef {bpl@itemsec:deng2025LEGEND}{0}
+\csedef {bpl@itemnumber:Chen2024scCTS}{2}\csedef {bpl@itemsec:Chen2024scCTS}{0}
+\csedef {bpl@itemnumber:deng2023cofunctional}{3}\csedef {bpl@itemsec:deng2023cofunctional}{0}
+\csedef {bpl@itemnumber:liang2023energy}{4}\csedef {bpl@itemsec:liang2023energy}{0}
+\csedef {bpl@itemnumber:Deng2021short}{5}\csedef {bpl@itemsec:Deng2021short}{0}
+\csdef {bpl@items}{5}\csdef {bpl@secitems:0}{5}
