@@ -1,0 +1,293 @@
+% !TeX encoding = UTF-8
+% !TeX program = xelatex
+% !TeX spellcheck = en_US
+% choose Xelatex compiler 选择Xelatex进行编译
+\documentclass{resume}
+\usepackage{zh_CN-Adobefonts_external} 
+\usepackage{linespacing_fix}
+
+
+\usepackage[colorlinks, urlcolor=blue]{hyperref}
+\usepackage{datetime2}  % control the time format
+
+\addbibresource{publications.bib}
+\boldname{Deng}{Tao}{T.}  % define the name shown in bold format
+
+% read manual https://github.com/xiangrongjingujiu/latex-languageSelection
+% \usepackage[Chinese]{languageSelection}
+\usepackage[English]{languageSelection}
+
+% control spacing between lines
+\linespread{1.0}
+
+% dfine the symbols '+' and '-'
+\newcommand{\plus}{\raisebox{.5\height}{\scalebox{.6}{+}}}
+\newcommand{\minus}{\raisebox{.4\height}{\scalebox{1}{-}}}
+
+
+\begin{document}
+\pagenumbering{gobble}
+
+
+
+% write your name here
+\CN{
+  \name{邓韬}
+  \rightline{\small \textit{最后更新于 \today}}
+}
+\EN{
+  \name{Tao Deng}
+  \rightline{\small \textit{Last updated in \today}}
+}
+\vspace{0.2em}
+
+
+%----------------personal info-------------------------------
+% must write 4 curly brackets behind the \info
+% each \info{}{}{}{} occupies one line
+% you can call \info{}{}{}{} if you want to write your info in two lines
+
+\CN{
+  \info{\IconInfo{RedViolet}{\faMobile*}{\hspace{-0.2em}\plus\,86\,\minus\,18273001407}}
+  {\IconInfo{OliveGreen}{\faEnvelope}{taodeng@link.cuhk.edu.cn}}
+  {\IconInfo{}{\faGithub}{\href{https://github.com/ToryDeng}{\myuline{github.com/ToryDeng}}}}
+  {\IconInfo{RedOrange}{\faHouseUser}{\href{https://torydeng.github.io/}{\underline{个人主页}}}}
+  
+}
+\EN{
+  % \info{\faMapMarker* Shenzhen, Guangdong, China}  % physical address
+  % {}
+  % {}
+  % {}
+  
+  \info{\IconInfo{RedViolet}{\faMobile*}{\hspace{-0.2em}\plus\,86\,\minus\,18273001407}}
+  {\IconInfo{OliveGreen}{\faEnvelope}{taodeng@link.cuhk.edu.cn}}
+  {\IconInfo{}{\faGithub}{\href{https://github.com/ToryDeng}{\myuline{github.com/ToryDeng}}}}
+  {\IconInfo{RedOrange}{\faHouseUser}{\href{https://torydeng.github.io/}{\myuline{home page}}}}
+  
+  
+}
+
+
+
+
+%***大标题，下面有横线做分割
+%***一般的标题有：教育背景，实习（项目）经历，工作经历，自我评价，求职意向，等等
+%-----------------EDUCATION-----------------
+\CN{% \texorpdfstring{\faGraduationCap}{}\ 
+  \section{教育背景}
+}
+\EN{% \texorpdfstring{\faGraduationCap}{}\ 
+  \section{EDUCATION}
+}
+% the first university
+\CN{ 
+    \DatedLocatedItem{香港中文大学（深圳）}{2022.09 -- （预计）2027.06}{数据科学专业，博士在读}{深圳，广东}
+}
+\EN{
+    \DatedLocatedItem{The Chinese University of Hong Kong, Shenzhen (CUHK-SZ)}{Sep. 2022 -- Expected Jun. 2027}{Ph.D. student in Data Science}{Shenzhen, Guangdong}
+}
+
+% the second university
+\CN{
+    \DatedLocatedItem{中南财经政法大学}{2018.09 -- 2022.06}{数据科学与大数据技术专业，理学学士}{武汉，湖北}
+}
+\EN{
+    \DatedLocatedItem{Zhongnan University of Economics and Law (ZUEL)}{Sep. 2018 -- Jun. 2022}{B.Sc. in Data Science and Big Data Technology}{Wuhan, Hubei}
+}
+
+
+%-----------------PUBLICATIONS-----------------
+\CN{% \texorpdfstring{\faPencil*}{}\ 
+    \section{发表论文} 
+    $^\dagger$: 同等贡献。
+}
+\EN{% \texorpdfstring{\faPencil*}{}\ 
+    \section{PUBLICATIONS} 
+    $^\dagger$: equal contribution.
+}
+\vspace{-0.5em}
+\nocite{*}
+\printbibliography[heading=none]
+
+%-----------------PROJECTS-----------------
+\CN{% \texorpdfstring{\faProjectDiagram}{}\ 
+  \section{项目经历}
+}
+\EN{% \texorpdfstring{\faProjectDiagram}{}\ 
+  \section{PROJECTS}
+}
+
+
+% the first project
+\CN{
+    \DatedBoldItem{研究神经网络的双下降现象}{2023.05 -- 2023.06}
+    \begin{itemize}[parsep=0.5ex]
+      \item 复现一篇关于神经网络的决策边界和双下降现象的 \href{https://doi.org/10.48550/arXiv.2203.08124}{CVPR 2022 论文}。
+      \item 和组员共同撰写了一篇论文报告复现结果，并以随机矩阵理论分析双下降现象。
+    \end{itemize}
+}
+\EN{
+    \DatedBoldItem{Investigating the Double Descent Phenomenon in Neural Networks}{May 2023 -- Jun. 2023}
+    \begin{itemize}[parsep=0.5ex]
+      \item Reproduced a \href{https://doi.org/10.48550/arXiv.2203.08124}{CVPR 2022 paper} focusing on the decision boundaries and double descent of neural networks.
+      \item Co-authored a paper that reported reproducing results and analyzed double descent using random matrix theory.
+    \end{itemize}
+}
+
+
+% the second project
+\CN{
+    \DatedBoldItem{多模态转录组学的特征选择方法基准测试 \href{https://github.com/ToryDeng/FeatureSelectionBenchmarks}{[代码]}}{2021.03 -- 2023.03}
+    \begin{itemize}[parsep=0.5ex]
+      \item 收集/实现常用于单细胞RNA测序/空间转录组数据的特征选择方法。
+      \item 实现一个用一行代码完成对比实验和保存数据的工作流。
+    \end{itemize}
+}
+\EN{
+    \DatedBoldItem{Benchmarking Feature Selection Methods for Multimodal Transcriptomics \href{https://github.com/ToryDeng/FeatureSelectionBenchmarks}{[code]}}{Mar. 2021 -- Jan. 2023}
+    \begin{itemize}[parsep=0.5ex]
+      \item Compiled prevalent feature selection methods in scRNA-seq/spatial transcriptomics data analyses.
+      \item Developed a pipeline for streamlined comparative experiments and efficient result storage.
+    \end{itemize}
+}
+
+
+% the third project
+\CN{
+    \DatedBoldItem{中南财经政法大学本科毕业论文 \LaTeX 模板 \href{https://github.com/ToryDeng/ZUEL-Thesis}{[代码]}}{2022.03}
+    \begin{itemize}[parsep=0.5ex]
+      \item 在一周内学习了基础 \LaTeX 命令，并编写了本科毕业论文的 \LaTeX 模板。
+    \end{itemize}
+}
+\EN{
+    \DatedBoldItem{The \LaTeX ~Template for Bachelor's Thesis at ZUEL \href{https://github.com/ToryDeng/ZUEL-Thesis}{[code]}}{Mar. 2022}
+    \begin{itemize}[parsep=0.5ex]
+      \item Acquired fundamental \LaTeX ~commands and crafted a \LaTeX ~template for the bachelor's thesis within one week.
+    \end{itemize}
+}
+
+% the fourth project
+% \CN{
+%     \DatedBoldItem{基于生成对抗网络（GAN）的批次效应移除}{2021.02 -- 2021.03}
+%     \begin{itemize}[parsep=0.5ex]
+%       \item 研究用生成对抗网络移除单细胞RNA测序数据的批次效应的表现。
+%     \end{itemize}
+% }
+% \EN{
+%     \DatedBoldItem{Batch Effect Removal Using Generative Adversarial Networks (GANs)}{Feb. 2021 -- Mar. 2021}
+%     \begin{itemize}[parsep=0.5ex]
+%       \item Investigated the performance of GANs in removing batch effects from scRNA-seq datasets.
+%     \end{itemize}
+% }
+
+% the fifth project
+\CN{
+    \DatedBoldItem{科研团队服务器管理}{2020.12至今}
+    \begin{itemize}[parsep=0.5ex]
+      \item 先后管理一台CentOS系统的亚马逊云服务器和五台Ubuntu系统的物理服务器。
+      \item 学习了如何配置和创建云服务器、构建和使用亚马逊机器映像等操作。
+      \item 负责软件安装、安全增强、用户管理、资源调配等事务。
+    \end{itemize}
+}
+\EN{
+    \DatedBoldItem{Server Management for Research Teams}{Dec. 2020 -- Present}
+    \begin{itemize}[parsep=0.5ex]
+      \item Managed both an Amazon cloud server running CentOS and five physical servers running Ubuntu.
+      \item Gained expertise in configuring and deploying cloud servers, creating and utilizing Amazon Machine Images, among other cloud computing tasks.
+      \item Took charge of software deployment, systems security, user governance, and resource management.
+    \end{itemize}
+}
+
+
+
+%-----------------HONORS AND AWARDS-----------------
+\CN{% \texorpdfstring{\faTrophy}{}\ 
+  \section{荣誉奖项}
+}
+\EN{% \texorpdfstring{\faTrophy}{}\ 
+  \section{HONORS AND AWARDS}
+}
+\CN{
+    \DatedItem{中南财经政法大学优秀学士学位论文}{2022}{}
+    \DatedItem{大学生创新训练计划国家级优秀结项}{2021}{}
+    \DatedItem{国家励志奖学金}{2021, 2019}{}
+    \DatedItem{大学生数学建模比赛省二等奖}{2020, 2019}{}
+    \DatedItem{“梧桐树”励志奖学金}{2019}{}
+}
+\EN{
+    \DatedItem{Outstanding Bachelor's Thesis Award from ZUEL}{2022}{}
+    \DatedItem{Outstanding Project in National College Student Innovation Training Program}{2021}{}
+    \DatedItem{National Encouragement Scholarship}{2021, 2019}{}
+    \DatedItem{Second Prize in the Provincial Contemporary Undergraduate Mathematical Contest in Modeling}{2020, 2019}{}
+    \DatedItem{``Wutong Tree'' Encouragement Scholarship}{2019}{}
+}
+
+
+
+
+
+
+%-----------------SKILLS-----------------
+% \CN{
+% \section{技能}
+
+% \subsection{\textbf{电脑技能：}}
+% \vspace{-1em}
+%     \begin{multicols}{2}
+%     \begin{itemize}[parsep=0.5ex]
+%         \item \textbf{语言：\ \ \ \ }Python, R, \LaTeX, ~MATLAB, C\plus\plus
+%         \item \textbf{框架：\ }Scikit-learn, PyTorch, Keras, Scanpy
+%         \item \textbf{平台：\ \ \ }Linux, Windows, AWS Cloud
+%     \end{itemize}
+%     \end{multicols}
+
+% \subsection{\textbf{英语技能：}}
+% \vspace{-1em}
+%     \begin{multicols}{2}
+%     \begin{itemize}[parsep=0.5ex]
+%         \item \textbf{雅思} (总分: 7)
+%         \item \textbf{六级} (574分)
+%     \end{itemize}
+%     \end{multicols}
+% }
+
+% \EN{
+% \section{SKILLS}
+% \subsection{\textbf{Computer Skills:}}
+% \vspace{-1em}
+%     \begin{multicols}{2}
+%     \begin{itemize}[parsep=0.5ex]
+%         \item \textbf{Languages:\ \ \ \ }Python, R, \LaTeX, ~MATLAB, C\plus\plus
+%         \item \textbf{Frameworks:\ }Scikit-learn, PyTorch, Keras, Scanpy
+%         \item \textbf{Platforms:\ \ \ }Linux, Windows, AWS Cloud
+%     \end{itemize}
+%     \end{multicols}
+
+% \subsection{\textbf{English Skills:}}
+% \vspace{-1em}
+%     \begin{multicols}{2}
+%     \begin{itemize}[parsep=0.5ex]
+%         \item \textbf{IELTS} (overall band score: 7)
+%         \item \textbf{CET-6} (574 points)
+%     \end{itemize}
+%     \end{multicols}
+
+% }
+
+
+
+%-----------------TEACHING EXPERIENCES-----------------
+\CN{% \texorpdfstring{\faChalkboardTeacher}{}\ 
+    \section{教学经历}
+    \DatedItem{STA2001 概率和统计 I}{2023}{助教}
+    \DatedItem{STA2003 概率}{2022}{助教}
+}
+\EN{% \texorpdfstring{\faChalkboardTeacher}{}\ 
+    \section{TEACHING EXPERIENCES}
+    \DatedItem{STA2001 Probability and Statistics I}{2023}{teaching assistant}
+    \DatedItem{STA2003 Probability}{2022}{teaching assistant}
+    
+}
+
+\end{document}

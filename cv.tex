@@ -1,0 +1,58 @@
+% !TEX root = cv.tex
+% !TEX encoding = UTF-8 Unicode
+
+%-------------------------------------------------------------------------------
+%	CONFIGURATIONS
+%-------------------------------------------------------------------------------
+\documentclass[11pt, a4paper]{awesome-cv}
+
+\geometry{left=1.2cm, top=.8cm, right=1.2cm, bottom=1.6cm, footskip=.5cm}
+\usepackage[backend=biber,style=numeric,sorting=ydnt,maxbibnames=99]{biblatex}
+\addbibresource{publications.bib}
+\input{content/publication-style.tex}
+
+\colorlet{awesome}{black}
+\setbool{acvSectionColorHighlight}{true}
+\renewcommand*{\sectionstyle}[1]{{\color{awesome-purple}\sectionstyleface{#1}}}
+\renewcommand{\acvHeaderSocialSep}{\quad\textbar\quad}
+\hypersetup{colorlinks=true, urlcolor=awesome-skyblue, linkcolor=awesome-skyblue, citecolor=awesome-skyblue}
+
+
+%-------------------------------------------------------------------------------
+%	PERSONAL INFORMATION
+%-------------------------------------------------------------------------------
+\name{Tao}{Deng}
+\position{Ph.D. Student in Data Science}
+\address{Shenzhen, Guangdong, China}
+
+\mobile{(+86) 182-7300-1407}
+\email{taodeng@link.cuhk.edu.cn}
+\homepage{https://torydeng.github.io/}
+\github{ToryDeng}
+\googlescholar{0QI92MsAAAAJ}{Tao Deng}
+
+
+%-------------------------------------------------------------------------------
+\begin{document}
+
+\makecvheader
+
+\makecvfooter
+  {Last updated \today}
+  {}
+  {\thepage}
+
+
+%-------------------------------------------------------------------------------
+%	CV/RESUME CONTENT
+%-------------------------------------------------------------------------------
+\input{content/education.tex}
+\input{content/publications.tex}
+\input{content/honors.tex}
+\input{content/service.tex}
+\input{content/teaching.tex}
+\input{content/skills.tex}
+
+
+%-------------------------------------------------------------------------------
+\end{document}

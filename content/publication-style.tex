@@ -1,0 +1,32 @@
+\setlength{\bibhang}{1.8em}
+\renewcommand*{\finentrypunct}{}
+\DeclareFieldFormat[article]{title}{\mkbibemph{#1}}
+\DeclareFieldFormat[article]{journaltitle}{\mkbibbold{#1}}
+\DeclareFieldFormat{pages}{#1}
+\DeclareFieldFormat{doi}{\mkbibbrackets{\href{https://doi.org/#1}{DOI}}}
+\DeclareFieldFormat{note}{\mkbibbrackets{\href{#1}{Code}}}
+\DeclareBibliographyDriver{article}{%
+  \printnames{author}%
+  \iffieldundef{year}
+    {}
+    {\addspace\mkbibparens{\printfield{year}}}%
+  \setunit{\addperiod\space}%
+  \printfield{title}%
+  \setunit{\addperiod\space}%
+  \printfield{journaltitle}%
+  \iffieldundef{volume}
+    {}
+    {\setunit{\addcomma\space}\printfield{volume}}%
+  \iffieldundef{number}
+    {}
+    {\mkbibparens{\printfield{number}}}%
+  \iffieldundef{pages}
+    {}
+    {\setunit{\addcomma\space}\printfield{pages}}%
+  \iffieldundef{doi}
+    {}
+    {\setunit{\addperiod\space}\printfield{doi}}%
+  \iffieldundef{note}
+    {}
+    {\setunit{\addspace}\printfield{note}}%
+  \finentry}
