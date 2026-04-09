@@ -12,11 +12,22 @@
   backend=biber,
   style=publist,
   plsorting=ydnt,
+  nameorder=given-family,
   maxbibnames=99,
-  plauthorhandling=highlight
+  plauthorhandling=highlight,
+  annotations={equal}
 ]{biblatex}
 
 \plauthorname[Tao]{Deng}
+\renewcommand*{\plauthorhl}[1]{\textcolor{awesome-gold}{#1}}
+\let\publistorigmkbibnamefamily\mkbibnamefamily
+\renewcommand*{\mkbibnamefamily}[1]{%
+  \begingroup
+  \renewcommand*{\bplannot}{}%
+  \publistorigmkbibnamefamily{#1}%
+  \endgroup
+  \bplannot}
+\SetAnnotSymbols{\dagger,*}
 \addbibresource{publications.bib}
 \input{content/publication-style.tex}
 
