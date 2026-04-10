@@ -81,7 +81,7 @@
 \defaultfontfeatures{
   Renderer=HarfBuzz,
 }
-\setmainfont{Source Sans 3}[
+\setmainfont{Source Serif 4}[
   UprightFont=*,
   ItalicFont=* Italic,
   BoldFont=* Bold,
@@ -89,7 +89,7 @@
   FontFace={l}{n}{Font=* Light},
   FontFace={l}{it}{Font=* Light Italic},
 ]
-\setsansfont{Source Sans 3}[
+\setsansfont{Source Serif 4}[
   UprightFont=*,
   ItalicFont=* Italic,
   BoldFont=* Bold,
@@ -97,7 +97,7 @@
   FontFace={l}{n}{Font=* Light},
   FontFace={l}{it}{Font=* Light Italic},
 ]
-\newfontfamily\roboto{Roboto}[
+\newfontfamily\roboto{Source Serif 4}[
   UprightFont=*,
   ItalicFont=* Italic,
   BoldFont=* Bold,
